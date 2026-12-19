@@ -29,8 +29,8 @@ The shop name on every page is a setting (`SHOP_NAME` in `.env`, default `Bazaar
 The fastest way to try the app, without installing MySQL. For the full MySQL setup, see [Getting started](#getting-started).
 
 ```bash
-git clone <your-repo-url> e-shopping
-cd e-shopping
+git clone https://github.com/Dipta3567/E-Shopping.git
+cd E-Shopping
 python -m venv venv
 venv\Scripts\activate            # macOS / Linux: source venv/bin/activate
 pip install -r requirements.txt
@@ -111,8 +111,8 @@ Open <http://127.0.0.1:8000>. Sign in as a seller `seller1@example.com` or a cus
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url> e-shopping
-cd e-shopping
+git clone https://github.com/Dipta3567/E-Shopping.git
+cd E-Shopping
 ```
 
 ### 2. Create a virtual environment and install dependencies
