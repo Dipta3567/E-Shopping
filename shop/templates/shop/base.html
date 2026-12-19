@@ -1,0 +1,60 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}{{ shop_name }} E-Shopping{% endblock %}</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f1c3d'/%3E%3Cpath d='M7 11h18l-2 15H9z' fill='%238b6cff'/%3E%3Cpath d='M12 11a4 4 0 0 1 8 0' fill='none' stroke='%233dd68c' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="{% static 'shop/styles.css' %}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="logo" href="{% url 'shop:home' %}" aria-label="Home">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M8 14h24l-3 21H11z" class="lg-body"></path>
+          <path d="M14 14v-2a6 6 0 0 1 12 0v2" class="lg-handle"></path>
+          <circle cx="15" cy="20" r="2" class="lg-dot"></circle>
+          <circle cx="25" cy="20" r="2" class="lg-dot"></circle>
+        </svg>
+      </a>
+      <div class="head-text">
+        <h1>{{ shop_name }} E-Shopping</h1>
+        <p class="lede">Sell products as a seller, or shop, fill a cart and pay the bill as a customer. Built with Django and MySQL.</p>
+      </div>
+      <div class="head-tools">
+        {% if me_person %}
+          <form class="who" method="post" action="{% url 'shop:sign_out' %}">
+            {% csrf_token %}
+            <span class="who-name">
+              <span class="role-tag">{% if me_seller %}Seller{% else %}Customer{% endif %}</span>
+              <strong>{{ me_person.name }}</strong>
+            </span>
+            <button type="submit" class="btn" title="Sign out (the old Exit option)">Sign out</button>
+          </form>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="notice" role="note"><strong>Practice project.</strong> No real products and no real money, and it isn't connected to any real shop. Use made-up details.</p>
+
+    {% if messages %}
+      <div class="flash-list" role="status">
+        {% for message in messages %}
+          <p class="msg {% if message.tags == 'success' %}ok{% elif message.tags == 'error' %}bad{% else %}warn{% endif %}">{{ message }}</p>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-foot wrap">
+    Rebuilt with Django and MySQL from a Python console E-Shopping App.
+  </footer>
+</body>
+</html>

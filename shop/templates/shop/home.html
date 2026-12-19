@@ -1,0 +1,55 @@
+{% extends "shop/base.html" %}
+{% block content %}
+<section aria-labelledby="homeTitle">
+  <h2 id="homeTitle" class="screen-title">Welcome to {{ shop_name }}</h2>
+  {# The old main menu: 1. Seller Panel  2. Customer Panel  3. Exit #}
+  <div class="choice-grid two">
+    <a class="choice" href="{% url 'shop:seller' %}">
+      <span class="choice-icon" aria-hidden="true">🏪</span>
+      <span class="choice-title">Seller panel</span>
+      <span class="choice-text">Sign in or open a seller account. Add products, change their price or stock, delete them, and see what you earned.</span>
+    </a>
+    <a class="choice" href="{% url 'shop:customer' %}">
+      <span class="choice-icon" aria-hidden="true">🛒</span>
+      <span class="choice-title">Customer panel</span>
+      <span class="choice-text">Sign in or open a customer account. Browse {{ on_shelf }} product{{ on_shelf|pluralize }}, fill your cart and pay the bill.</span>
+    </a>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h2>How it works</h2></div>
+    <ul class="rules">
+      <li>Sellers list products with a price and a quantity. Several sellers can sell the same product; each one sells a name once.</li>
+      <li>Putting items in your cart takes them off the shelf, so nobody else can buy the last one. Take them out of the cart and they go back.</li>
+      <li>Paying the bill saves your order, empties your cart, and pays each seller for their own items.</li>
+      <li>When a seller deletes a product, it leaves every cart too.</li>
+    </ul>
+  </div>
+
+  {% if demo_ready %}
+    <div class="card demo-card">
+      <div class="card-head">
+        <h2>Try it with the demo accounts</h2>
+        <p class="sub">Made-up people, for practice</p>
+      </div>
+      <div class="demo-grid">
+        <div>
+          <p class="demo-label">Sellers</p>
+          <p class="mono">{{ demo.seller_emails|join:", " }}</p>
+        </div>
+        <div>
+          <p class="demo-label">Customers</p>
+          <p class="mono">{{ demo.customer_emails|join:", " }}</p>
+        </div>
+      </div>
+      <p class="mono"><span class="muted">password for all of them</span> {{ demo.password }}</p>
+      <p class="help">To put the demo back as it was, run <code class="mono">python manage.py seed_demo --reset</code>.</p>
+    </div>
+  {% else %}
+    <div class="card">
+      <div class="card-head"><h2>An empty shop</h2></div>
+      <p class="help">Open a seller account and add products, or fill the shop with demo data by running <code class="mono">python manage.py seed_demo</code>.</p>
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

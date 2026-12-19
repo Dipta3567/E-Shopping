@@ -1,0 +1,23 @@
+{% extends "shop/base.html" %}
+{% load shop_extras %}
+{% block title %}Change {{ product.name }} · {{ shop_name }}{% endblock %}
+{% block content %}
+<section class="card auth confirm">
+  <a class="btn ghost small back" href="{% url 'shop:seller_dashboard' %}">← Back</a>
+  <h2>Change {{ product.name }}</h2>
+  <p class="help">Set a new price, or how many are on the shelf. 0 means sold out: it stays in your list but customers can't see it.
+    {% if in_carts %}It is in {{ in_carts }} cart{{ in_carts|pluralize }} now; those items are already off the shelf, and a new price applies to them too.{% endif %}</p>
+  <form method="post" class="stack" novalidate>
+    {% csrf_token %}
+    {% include "shop/_form_errors.html" %}
+    <div class="form-grid">
+      {% include "shop/_field.html" with field=form.price %}
+      {% include "shop/_field.html" with field=form.quantity %}
+    </div>
+    <div class="row-buttons">
+      <button type="submit" class="btn primary">Save</button>
+      <a class="btn" href="{% url 'shop:seller_dashboard' %}">Not now</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

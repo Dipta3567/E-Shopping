@@ -1,0 +1,9 @@
+{# Python asked: name, email, phone, address, password, password again. #}
+<div class="form-grid">
+  {% include "shop/_field.html" with field=form.name wide=True %}
+  {% include "shop/_field.html" with field=form.email %}
+  {% include "shop/_field.html" with field=form.phone %}
+  {% include "shop/_field.html" with field=form.address wide=True %}
+  {% include "shop/_field.html" with field=form.password1 %}
+  {% include "shop/_field.html" with field=form.password2 %}
+</div>

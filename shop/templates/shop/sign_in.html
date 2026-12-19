@@ -1,0 +1,34 @@
+{% extends "shop/base.html" %}
+{% block title %}{{ role|capfirst }} panel · {{ shop_name }}{% endblock %}
+{% block content %}
+<section class="card auth">
+  <a class="btn ghost small back" href="{% url 'shop:home' %}">← Back</a>
+  <h2>{{ role|capfirst }} panel</h2>
+
+  {# Python: 1) Create New Account  2) Login in Existing Account.  Tabs are plain links. #}
+  <nav class="tabs" aria-label="Sign in or create an account">
+    <a class="tab" href="?tab=signin" {% if tab == "signin" %}aria-current="page"{% endif %}>Sign in</a>
+    <a class="tab" href="?tab=signup" {% if tab == "signup" %}aria-current="page"{% endif %}>Create an account</a>
+  </nav>
+
+  {% if tab == "signup" %}
+    <p class="help">{% if role == "seller" %}Open a seller account to list products in {{ shop_name }}.{% else %}Open a customer account to shop and pay.{% endif %} One email can have one account.</p>
+    <form method="post" class="stack" novalidate>
+      {% csrf_token %}
+      <input type="hidden" name="action" value="signup">
+      {% include "shop/_form_errors.html" with form=signup_form %}
+      {% include "shop/_person_fields.html" with form=signup_form %}
+      <div class="row-buttons"><button type="submit" class="btn primary">Create the account</button></div>
+    </form>
+  {% else %}
+    <form method="post" class="stack" novalidate>
+      {% csrf_token %}
+      <input type="hidden" name="action" value="signin">
+      {% include "shop/_form_errors.html" with form=signin_form %}
+      {% include "shop/_field.html" with field=signin_form.email %}
+      {% include "shop/_field.html" with field=signin_form.password %}
+      <div class="row-buttons"><button type="submit" class="btn primary">Sign in</button></div>
+    </form>
+  {% endif %}
+</section>
+{% endblock %}

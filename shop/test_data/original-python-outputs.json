@@ -1,0 +1,2585 @@
+{
+ "shop_setup": [
+  {
+   "step": "seller 1 adds Iphone",
+   "output": "Item Added\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 1 adds Samsung",
+   "output": "Item Added\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 2 adds Macbook",
+   "output": "Item Added\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 2 adds PC",
+   "output": "Item Added\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "customer views products",
+   "output": "----------------------Product List--------------------\nProduct\tprice\tQuantity\nIphone\t100000\t10\nSamsung\t80000\t20\nMacbook\t70000\t30\nPC\t50000\t40\n\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 1 views own products",
+   "output": "----------------------Product List--------------------\nProduct\tprice\tQuantity\nIphone\t100000\t10\nSamsung\t80000\t20\n\n\nTotal Earned : 0\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  }
+ ],
+ "buy_and_pay": [
+  {
+   "step": "add Iphone x2",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     8
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       8
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 200000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [
+    [
+     "Iphone",
+     100000,
+     2
+    ]
+   ],
+   "total": 200000
+  },
+  {
+   "step": "add samsung x1 (lower case)",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     8
+    ],
+    [
+     "Samsung",
+     80000,
+     19
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       8
+      ],
+      [
+       "Samsung",
+       80000,
+       19
+      ]
+     ],
+     "earn": 280000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [
+    [
+     "Iphone",
+     100000,
+     2
+    ],
+    [
+     "Samsung",
+     80000,
+     1
+    ]
+   ],
+   "total": 280000
+  },
+  {
+   "step": "add IPHONE x1 again",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     7
+    ],
+    [
+     "Samsung",
+     80000,
+     19
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       7
+      ],
+      [
+       "Samsung",
+       80000,
+       19
+      ]
+     ],
+     "earn": 380000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [
+    [
+     "Iphone",
+     100000,
+     3
+    ],
+    [
+     "Samsung",
+     80000,
+     1
+    ]
+   ],
+   "total": 380000
+  },
+  {
+   "step": "view cart",
+   "output": "****View Cart****\nName\tPrice\tQuantity\nIphone\t100000\t3\nSamsung\t80000\t1\nTotal price : 380000\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     7
+    ],
+    [
+     "Samsung",
+     80000,
+     19
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       7
+      ],
+      [
+       "Samsung",
+       80000,
+       19
+      ]
+     ],
+     "earn": 380000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [
+    [
+     "Iphone",
+     100000,
+     3
+    ],
+    [
+     "Samsung",
+     80000,
+     1
+    ]
+   ],
+   "total": 380000
+  },
+  {
+   "step": "pay bill",
+   "output": "Total Bill 380000 paid successfully\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     7
+    ],
+    [
+     "Samsung",
+     80000,
+     19
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       7
+      ],
+      [
+       "Samsung",
+       80000,
+       19
+      ]
+     ],
+     "earn": 380000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "view cart after paying",
+   "output": "****View Cart****\nName\tPrice\tQuantity\nTotal price : 0\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     7
+    ],
+    [
+     "Samsung",
+     80000,
+     19
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       7
+      ],
+      [
+       "Samsung",
+       80000,
+       19
+      ]
+     ],
+     "earn": 380000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 1 views own products",
+   "output": "----------------------Product List--------------------\nProduct\tprice\tQuantity\nIphone\t100000\t7\nSamsung\t80000\t19\n\n\nTotal Earned : 380000\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     7
+    ],
+    [
+     "Samsung",
+     80000,
+     19
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       7
+      ],
+      [
+       "Samsung",
+       80000,
+       19
+      ]
+     ],
+     "earn": 380000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  }
+ ],
+ "too_many": [
+  {
+   "step": "add PC x41 (only 40)",
+   "output": "Item Quantity exceeded !!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "add PC x40 (all of them)",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     0
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       0
+      ]
+     ],
+     "earn": 2000000
+    }
+   ],
+   "cart": [
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "total": 2000000
+  },
+  {
+   "step": "customer views products (PC sold out)",
+   "output": "----------------------Product List--------------------\nProduct\tprice\tQuantity\nIphone\t100000\t10\nSamsung\t80000\t20\nMacbook\t70000\t30\n\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     0
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       0
+      ]
+     ],
+     "earn": 2000000
+    }
+   ],
+   "cart": [
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "total": 2000000
+  },
+  {
+   "step": "add PC x1 (sold out)",
+   "output": "Item Quantity exceeded !!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     0
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       0
+      ]
+     ],
+     "earn": 2000000
+    }
+   ],
+   "cart": [
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "total": 2000000
+  }
+ ],
+ "not_found": [
+  {
+   "step": "add Nokia x1",
+   "output": "Item Not Found\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  }
+ ],
+ "empty_cart": [
+  {
+   "step": "view empty cart",
+   "output": "****View Cart****\nName\tPrice\tQuantity\nTotal price : 0\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "pay empty cart",
+   "output": "Total Bill 0 paid successfully\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  }
+ ],
+ "negative_quantity": [
+  {
+   "step": "add Macbook x-5",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     35
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       35
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": -350000
+    }
+   ],
+   "cart": [
+    [
+     "Macbook",
+     70000,
+     -5
+    ]
+   ],
+   "total": -350000
+  },
+  {
+   "step": "view cart",
+   "output": "****View Cart****\nName\tPrice\tQuantity\nMacbook\t70000\t-5\nTotal price : -350000\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     35
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       35
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": -350000
+    }
+   ],
+   "cart": [
+    [
+     "Macbook",
+     70000,
+     -5
+    ]
+   ],
+   "total": -350000
+  }
+ ],
+ "zero_quantity": [
+  {
+   "step": "add Macbook x0",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [
+    [
+     "Macbook",
+     70000,
+     0
+    ]
+   ],
+   "total": 0
+  }
+ ],
+ "seller_delete": [
+  {
+   "step": "seller 1 deletes samsung",
+   "output": "Item Deleted\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 1 deletes Nokia (not theirs)",
+   "output": "Product not found\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 1 deletes PC (seller 2's)",
+   "output": "Product not found\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 1 views own products",
+   "output": "----------------------Product List--------------------\nProduct\tprice\tQuantity\nIphone\t100000\t10\n\n\nTotal Earned : 0\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  }
+ ],
+ "delete_same_name": [
+  {
+   "step": "seller 2 adds its own Iphone",
+   "output": "Item Added\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ],
+    [
+     "Iphone",
+     90000,
+     5
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ],
+      [
+       "Iphone",
+       90000,
+       5
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 2 deletes iphone",
+   "output": "Item Deleted\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ],
+    [
+     "Iphone",
+     90000,
+     5
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "add iphone x1",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ],
+    [
+     "Iphone",
+     90000,
+     4
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 100000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [
+    [
+     "Iphone",
+     90000,
+     1
+    ]
+   ],
+   "total": 90000
+  }
+ ],
+ "earn_before_paying": [
+  {
+   "step": "add Macbook x2",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     28
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       28
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 140000
+    }
+   ],
+   "cart": [
+    [
+     "Macbook",
+     70000,
+     2
+    ]
+   ],
+   "total": 140000
+  },
+  {
+   "step": "seller 2 views own products",
+   "output": "----------------------Product List--------------------\nProduct\tprice\tQuantity\nMacbook\t70000\t28\nPC\t50000\t40\n\n\nTotal Earned : 140000\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     28
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       28
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 140000
+    }
+   ],
+   "cart": [
+    [
+     "Macbook",
+     70000,
+     2
+    ]
+   ],
+   "total": 140000
+  }
+ ],
+ "deleted_product_in_cart": [
+  {
+   "step": "add Macbook x2",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     28
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       28
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 140000
+    }
+   ],
+   "cart": [
+    [
+     "Macbook",
+     70000,
+     2
+    ]
+   ],
+   "total": 140000
+  },
+  {
+   "step": "seller 2 deletes Macbook",
+   "output": "Item Deleted\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 140000
+    }
+   ],
+   "cart": [
+    [
+     "Macbook",
+     70000,
+     2
+    ]
+   ],
+   "total": 140000
+  },
+  {
+   "step": "view cart",
+   "output": "****View Cart****\nName\tPrice\tQuantity\nMacbook\t70000\t2\nTotal price : 140000\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 140000
+    }
+   ],
+   "cart": [
+    [
+     "Macbook",
+     70000,
+     2
+    ]
+   ],
+   "total": 140000
+  },
+  {
+   "step": "pay bill",
+   "output": "Total Bill 140000 paid successfully\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     10
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       10
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 140000
+    }
+   ],
+   "cart": [],
+   "total": 0
+  }
+ ],
+ "all_sold_out": [
+  {
+   "step": "seller 1 adds Charger x1",
+   "output": "Item Added\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Charger",
+     500,
+     1
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Charger",
+       500,
+       1
+      ]
+     ],
+     "earn": 0
+    },
+    {
+     "products": [],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "add Charger x1",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Charger",
+     500,
+     0
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Charger",
+       500,
+       0
+      ]
+     ],
+     "earn": 500
+    },
+    {
+     "products": [],
+     "earn": 0
+    }
+   ],
+   "cart": [
+    [
+     "Charger",
+     500,
+     1
+    ]
+   ],
+   "total": 500
+  },
+  {
+   "step": "customer views products",
+   "output": "----------------------Product List--------------------\nProduct\tprice\tQuantity\n\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Charger",
+     500,
+     0
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Charger",
+       500,
+       0
+      ]
+     ],
+     "earn": 500
+    },
+    {
+     "products": [],
+     "earn": 0
+    }
+   ],
+   "cart": [
+    [
+     "Charger",
+     500,
+     1
+    ]
+   ],
+   "total": 500
+  }
+ ],
+ "empty_list_hides_earnings": [
+  {
+   "step": "add Iphone x1",
+   "output": "Item Added!!\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     9
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       9
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 100000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [
+    [
+     "Iphone",
+     100000,
+     1
+    ]
+   ],
+   "total": 100000
+  },
+  {
+   "step": "pay bill",
+   "output": "Total Bill 100000 paid successfully\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Iphone",
+     100000,
+     9
+    ],
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Iphone",
+       100000,
+       9
+      ],
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 100000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 1 deletes Iphone",
+   "output": "Item Deleted\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Samsung",
+     80000,
+     20
+    ],
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [
+      [
+       "Samsung",
+       80000,
+       20
+      ]
+     ],
+     "earn": 100000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 1 deletes Samsung",
+   "output": "Item Deleted\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [],
+     "earn": 100000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  },
+  {
+   "step": "seller 1 views own products",
+   "output": "There are no product\n\n",
+   "returned": null,
+   "shelf": [
+    [
+     "Macbook",
+     70000,
+     30
+    ],
+    [
+     "PC",
+     50000,
+     40
+    ]
+   ],
+   "sellers": [
+    {
+     "products": [],
+     "earn": 100000
+    },
+    {
+     "products": [
+      [
+       "Macbook",
+       70000,
+       30
+      ],
+      [
+       "PC",
+       50000,
+       40
+      ]
+     ],
+     "earn": 0
+    }
+   ],
+   "cart": [],
+   "total": 0
+  }
+ ],
+ "_accounts": {
+  "duplicate_email_both_created": [
+   true,
+   true
+  ],
+  "second_account_can_log_in": true,
+  "wrong_password_returns": false,
+  "email_with_capitals_logs_in": false,
+  "seller_can_log_in_as_customer": false,
+  "output": "User Not Found\n\nUser Not Found\n\nUser Not Found\n\n"
+ }
+}

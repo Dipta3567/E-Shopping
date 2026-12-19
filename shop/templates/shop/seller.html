@@ -1,0 +1,95 @@
+{% extends "shop/base.html" %}
+{% load shop_extras %}
+{% block title %}{{ seller.name }} · {{ shop_name }}{% endblock %}
+{% block content %}
+<section>
+  <div class="card summary">
+    <div class="summary-top">
+      <div>
+        <p class="sub">Seller</p>
+        <h2>{{ seller.name }}</h2>
+        <p class="acct-line"><span class="badge">{{ seller.email }}</span></p>
+      </div>
+      <div class="balance-box">
+        <p class="sub">Total earned</p>
+        <p class="big">{{ seller.earned|tk }}</p>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>Products</dt><dd>{{ products|length }}</dd></div>
+      <div><dt>In stock</dt><dd>{{ in_stock }}</dd></div>
+      <div><dt>Sold out</dt><dd>{{ sold_out }}</dd></div>
+    </dl>
+  </div>
+
+  <div class="card action-card">
+    <nav class="tabs" aria-label="What would you like to do?">
+      {% for key, label in tabs %}
+        <a class="tab" href="?tab={{ key }}" {% if key == tab %}aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+
+    {% if tab == "add" %}
+      {# Python menu 2: Add Product #}
+      <form method="post" class="stack action-form" novalidate>
+        {% csrf_token %}
+        <input type="hidden" name="action" value="add">
+        {% include "shop/_form_errors.html" %}
+        <div class="form-grid">
+          {% include "shop/_field.html" with field=form.name wide=True %}
+          {% include "shop/_field.html" with field=form.price %}
+          {% include "shop/_field.html" with field=form.quantity %}
+        </div>
+        <p class="help">Prices are whole Taka, up to {{ max_price }}. Up to {{ max_stock }} in stock.</p>
+        <div class="row-buttons"><button type="submit" class="btn primary">Add the product</button></div>
+      </form>
+
+    {% elif tab == "sales" %}
+      {# New: what was paid for #}
+      <div class="table-wrap action-form">
+        <table class="history">
+          <thead><tr><th>Paid</th><th>Order</th><th>Customer</th><th>Product</th><th class="num">Price</th><th class="num">Qty</th><th class="num">You earned</th></tr></thead>
+          <tbody>
+            {% for s in sales %}
+              <tr>
+                <td>{{ s.order.paid_at|date:"j M Y, g:i A" }}</td>
+                <td class="mono">{{ s.order.number }}</td>
+                <td>{{ s.order.customer.name }}</td>
+                <td>{{ s.product_name }}</td>
+                <td class="num">{{ s.price|tk }}</td>
+                <td class="num">{{ s.quantity }}</td>
+                <td class="num amt-in">{{ s.line_total|tk }}</td>
+              </tr>
+            {% empty %}
+              <tr><td class="empty" colspan="7">No sales yet. You earn when a customer pays for your items.</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+
+    {% else %}
+      {# Python menu 1: View Products (and menu 3: Delete Product) #}
+      <div class="table-wrap action-form">
+        <table class="users">
+          <thead><tr><th>Product</th><th class="num">Price</th><th class="num">Quantity</th><th></th></tr></thead>
+          <tbody>
+            {% for p in products %}
+              <tr>
+                <td class="name">{{ p.name }}{% if not p.quantity %} <span class="badge off">Sold out</span>{% endif %}</td>
+                <td class="num">{{ p.price|tk }}</td>
+                <td class="num">{{ p.quantity }}</td>
+                <td class="acts">
+                  <a class="btn small" href="{% url 'shop:product_edit' p.pk %}">Change</a>
+                  <a class="btn small danger" href="{% url 'shop:product_delete' p.pk %}">Delete</a>
+                </td>
+              </tr>
+            {% empty %}
+              <tr><td class="empty" colspan="4">There are no products yet. <a class="linkish" href="?tab=add">Add your first product</a>.</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}
